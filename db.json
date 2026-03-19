@@ -1,0 +1,57 @@
+{
+  "columns": [
+    {
+      "id": "col-1",
+      "title": "A Fazer",
+      "order": 0
+    },
+    {
+      "id": "col-2",
+      "title": "Em Progresso",
+      "order": 1
+    },
+    {
+      "id": "col-3",
+      "title": "Concluído",
+      "order": 2
+    }
+  ],
+  "tasks": [
+    {
+      "id": "d44b2b80-2217-4839-b642-d03da34c92f5",
+      "title": "Criar tela de login",
+      "description": "",
+      "columnId": "col-1",
+      "priority": "high",
+      "createdAt": "2026-03-19T02:31:46.516Z",
+      "tag": "frontend"
+    },
+    {
+      "id": "8dc39e85-da78-4c2a-8ebc-0723949c2ed5",
+      "title": "Deploy no servidor",
+      "description": "",
+      "columnId": "col-3",
+      "priority": "low",
+      "createdAt": "2026-03-19T02:31:46.900Z",
+      "tag": "devops"
+    },
+    {
+      "id": "8c9f4b98-d43a-4f17-9a81-a530b7da4bb8",
+      "title": "Estudos dários",
+      "description": "",
+      "columnId": "col-2",
+      "priority": "high",
+      "createdAt": "2026-03-19T17:31:00.562Z",
+      "tag": ""
+    },
+    {
+      "id": "b0e9469d-a473-4362-97aa-7c7f36f7a1c6",
+      "title": "Estudar programação",
+      "description": "Estudar e praticar lógica todos os dias.",
+      "columnId": "col-2",
+      "priority": "high",
+      "createdAt": "2026-03-19T17:49:38.050Z",
+      "tag": ""
+    }
+  ]
+}

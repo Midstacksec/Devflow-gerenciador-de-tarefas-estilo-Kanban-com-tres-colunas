@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevFlow</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-icon">◈</span>
+          <span class="logo-text">DevFlow</span>
+        </div>
+        <span class="header-tag">Board Pessoal</span>
+      </div>
+      <div class="header-right">
+        <div class="search-wrapper">
+          <input type="text" id="searchInput" placeholder="buscar tarefas..." class="search-input" />
+          <span class="search-icon">⌕</span>
+        </div>
+        <button class="btn-new" id="openModal">+ Nova tarefa</button>
+      </div>
+    </header>
+
+    <main class="board-container">
+      <div class="board" id="board"></div>
+    </main>
+
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal" id="modal">
+        <div class="modal-header">
+          <h2 class="modal-title">Nova tarefa</h2>
+          <button class="modal-close" id="closeModal">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="field-group">
+            <label class="field-label">Título</label>
+            <input type="text" id="taskTitle" class="field-input" placeholder="O que precisa ser feito?" />
+          </div>
+          <div class="field-group">
+            <label class="field-label">Descrição</label>
+            <textarea id="taskDesc" class="field-textarea" placeholder="Detalhes opcionais..."></textarea>
+          </div>
+          <div class="field-row">
+            <div class="field-group">
+              <label class="field-label">Coluna</label>
+              <select id="taskColumn" class="field-select">
+                <option value="col-1">A Fazer</option>
+                <option value="col-2">Em Progresso</option>
+                <option value="col-3">Concluído</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label class="field-label">Prioridade</label>
+              <select id="taskPriority" class="field-select">
+                <option value="low">Baixa</option>
+                <option value="medium" selected>Média</option>
+                <option value="high">Alta</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-group">
+            <label class="field-label">Tag</label>
+            <input type="text" id="taskTag" class="field-input" placeholder="ex: frontend, bug, feature" />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn-cancel" id="cancelModal">Cancelar</button>
+          <button class="btn-submit" id="submitTask">Criar tarefa</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
